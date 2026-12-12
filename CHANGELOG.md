@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.1.4 (versionCode 6) - 2026-12-11
+- New app icon: the crown "Debt" logo. The image was only resized to fit the square icon (no cropping or changes), on its own light-grey background.
+
 ## v1.1.3 (versionCode 5) - 2026-12-05
 - Now targets Android API 36 (required by Google Play for new releases). No visible changes.
 
