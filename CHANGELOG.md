@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.6 (versionCode 8) - 2026-12-27
+- Each time the app opens it looks on GitHub for a newer version. Not for Google Play installs.
+- New setting: download and install automatically (the default), just check and tell me, or off.
+- New matching KL crown logo.
+
 ## v1.1.5 (versionCode 7) - 2026-12-27
 - New look for the crown logo and app icon: the letters, blue color, glow and crown now match across all the KL apps.
 

@@ -14,8 +14,8 @@ android {
         applicationId = "com.klventures.debtpayoff"
         minSdk = 26
         targetSdk = 36
-        versionCode = 7
-        versionName = "1.1.5"
+        versionCode = 8
+        versionName = "1.1.6"
         // AdMob ids for KL Debt Payoff (KL Ventures AdMob account). Test ids: app ca-app-pub-3940256099942544~3347511713, banner ca-app-pub-3940256099942544/9214589741
         manifestPlaceholders["admobAppId"] = "ca-app-pub-6145060231218214~1974977826"
         buildConfigField("String", "BANNER_AD_UNIT_ID", "\"ca-app-pub-6145060231218214/9153474742\"")
@@ -70,4 +70,9 @@ dependencies {
     testImplementation("junit:junit:4.13.2")
     testImplementation("androidx.test:core:1.6.1")
     testImplementation("org.json:json:20240303")
+}
+
+// Google Play forbids self-updating apps, so the Play bundle drops the install permissions.
+if (gradle.startParameter.taskNames.any { it.substringAfterLast(':').startsWith("bundle", ignoreCase = true) }) {
+    android.sourceSets.getByName("release").manifest.srcFile("play-manifest.xml")
 }

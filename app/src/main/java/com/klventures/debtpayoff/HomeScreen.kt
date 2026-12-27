@@ -44,7 +44,10 @@ fun HomeScreen(state: AppState, onOpen: (String) -> Unit) {
     val snaps = state.debts.map { it to Calc.snapshot(it, today) }
 
     Scaffold(
-        topBar = { TopAppBar(title = { Text("KL Debt Payoff") }) },
+        topBar = {
+            val activity = androidx.compose.ui.platform.LocalContext.current as android.app.Activity
+            TopAppBar(title = { Text("KL Debt Payoff") }, actions = { TextButton(onClick = { UpdateCheck.showSettings(activity) }) { Text("Settings") } })
+        },
         bottomBar = { AdBanner(Modifier.navigationBarsPadding()) },
         floatingActionButton = {
             ExtendedFloatingActionButton(

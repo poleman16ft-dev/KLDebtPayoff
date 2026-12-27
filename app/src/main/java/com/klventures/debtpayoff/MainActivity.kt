@@ -25,6 +25,11 @@ class MainActivity : ComponentActivity() {
         val state = AppState(getSharedPreferences("kl_debt_payoff", MODE_PRIVATE))
         setContent { KLTheme { App(state) } }
     }
+
+    override fun onStart() {
+        super.onStart()
+        UpdateCheck.run(this)
+    }
 }
 
 private val LightColors = lightColorScheme(
