@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.1.5 (versionCode 7) - 2026-12-27
+- New look for the crown logo and app icon: the letters, blue color, glow and crown now match across all the KL apps.
+
 ## v1.1.4 (versionCode 6) - 2026-12-11
 - New app icon: the crown "Debt" logo. The image was only resized to fit the square icon (no cropping or changes), on its own light-grey background.
 
